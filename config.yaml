@@ -1,0 +1,43 @@
+NUM_SIMULATIONS: 10
+RANDOM_SEED: 42
+ATTACK_DECAY: 0.05
+DEFENSE_DECAY: 0.05
+ENABLE_FLAGS: true
+SAVE_CSV: true
+SAVE_IMAGES: true
+TRACK_TEAM: "Tunisia"
+SHOW_PROGRESS: true
+TOP_N_TEAMS: 48
+LEAGUE_AVG_GOALS: 1.35
+POISSON_MAX_GOALS: 12
+EXTRA_TIME_LAMBDA: 0.25
+PENALTY_MIN_PROB: 0.30
+PENALTY_MAX_PROB: 0.70
+
+# Batching for large Monte Carlo runs
+BATCH_SIZE: 5000
+
+# Team biases (locked, non-editable from UI)
+TEAM_BIASES:
+  DOWN_ADJUST:
+    Sweden: 0.95
+    Scotland: 0.95
+    Belgium: 0.98
+    Croatia: 0.95
+    Brazil: 0.95
+    Argentina: 0.98
+  UP_ADJUST:
+    Egypt: 1.02
+    Japan: 1.05
+    Morocco: 1.05
+    Netherlands: 1.05
+    Norway: 1.05
+    USA: 1.01
+    Canada: 1.01
+    Colombia: 1.05
+
+# Optional focus team mode (UI controllable)
+FOCUS_TEAM_MODE:
+  enabled: false
+  team: "Tunisia"
+  bias_override: 1.05

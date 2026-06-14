@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Données (regénérables)
+data/matches_weighted.csv
+**/flags/*.png
+**/flags/teams_mapping.csv
+
+# Outputs regénérables
+outputs/
+assets/charts/

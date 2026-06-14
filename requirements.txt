@@ -1,0 +1,8 @@
+streamlit>=1.30
+plotly>=5.18
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+pyyaml>=6.0
+Pillow>=10.0
+requests>=2.31
